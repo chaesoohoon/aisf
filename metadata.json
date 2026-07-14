@@ -1,0 +1,6 @@
+{
+  "name": "AI 콘텐츠 크리에이터 과정 오리엔테이션",
+  "description": "AI WORKER CREATOR - AI 콘텐츠 크리에이터 과정 오리엔테이션 전문 프레젠테이션 웹앱 (16:9 해상도 최적화)",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
